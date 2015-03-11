@@ -1,1 +1,1 @@
-Welcome to the linux-analyze wiki!
+Welcome to the linux wiki!
