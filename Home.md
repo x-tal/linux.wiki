@@ -1,1 +1,1 @@
-Welcome to the linux wiki!
+Welcome to GOYONAM's linux study wiki!
