@@ -1,4 +1,5 @@
-# Welcome to GOYONAM's linux study wiki!
+# GOYONAM's linux study wiki
+Welcome to GOYONAM's linux study wiki!
 ## 진행
 * [정현석](https://github.com/DennisJung)
 * [유성엽](https://github.com/WHITESH2P)
