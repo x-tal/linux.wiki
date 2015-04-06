@@ -5,6 +5,7 @@ Welcome to GOYONAM's linux study wiki!
 * [유성엽](https://github.com/WHITESH2P)
 * [구교승](https://github.com/grammaright)
 * [김성연](https://github.com/freestarsunk)
+* [허준](https://github.com/gjwns2440)
 
 ## 진행
 * 운영체제와 리눅스, 커널 및 task 관리 기본 (~69p) [15.04.01](https://github.com/x-tal/linux/wiki/15.04.01)
