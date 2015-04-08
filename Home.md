@@ -9,4 +9,4 @@ Welcome to GOYONAM's linux study wiki!
 
 ## 진행
 * 운영체제와 리눅스, 커널 및 task 관리 기본 (~69p) [15.04.01](https://github.com/x-tal/linux/wiki/15.04.01)
-*  
+* [15.04.08](https://github.com/x-tal/linux/wiki/15.04.08)
